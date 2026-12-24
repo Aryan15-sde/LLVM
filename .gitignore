@@ -1,0 +1,8 @@
+build/
+*.so
+*.o
+*.out
+*.ll
+obf_bin
+.vscode/
+.idea/
